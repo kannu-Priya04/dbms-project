@@ -1,0 +1,71 @@
+
+// STONE AGGREGATES BUSINESS
+// Aggregation Queries
+
+// 1. Total sales value by payment status
+db.orders.aggregate([
+  {
+    $group: {
+      _id: "$paymentStatus",
+      totalSales: { $sum: "$totalAmount" },
+      totalOrders: { $sum: 1 }
+    }
+  }
+]);
+
+// 2. Total quantity sold for each product
+db.orders.aggregate([
+  { $unwind: "$items" },
+  {
+    $group: {
+      _id: "$items.productName",
+      totalQuantity: { $sum: "$items.quantityTonnes" },
+      totalRevenue: { $sum: "$items.lineTotal" }
+    }
+  },
+  { $sort: { totalQuantity: -1 } }
+]);
+
+// 3. Total orders by customer
+db.orders.aggregate([
+  {
+    $group: {
+      _id: "$customerId",
+      totalOrders: { $sum: 1 },
+      totalPurchase: { $sum: "$totalAmount" }
+    }
+  },
+  { $sort: { totalPurchase: -1 } }
+]);
+
+// 4. Join orders with customer details
+db.orders.aggregate([
+  {
+    $lookup: {
+      from: "customers",
+      localField: "customerId",
+      foreignField: "customerId",
+      as: "customerDetails"
+    }
+  },
+  { $unwind: "$customerDetails" },
+  {
+    $project: {
+      _id: 0,
+      orderId: 1,
+      customerName: "$customerDetails.customerName",
+      city: "$customerDetails.city",
+      totalAmount: 1
+    }
+  }
+]);
+
+// 5. Count orders by order status
+db.orders.aggregate([
+  {
+    $group: {
+      _id: "$orderStatus",
+      numberOfOrders: { $sum: 1 }
+    }
+  }
+]);
