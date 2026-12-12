@@ -1,0 +1,10 @@
+
+{
+  "collection": "orders",
+  "description": "Aggregation and customer-order relationship analysis",
+  "queries": [
+    "db.orders.aggregate([{ $group: { _id: '$customerId', totalOrders: { $sum: 1 }, totalPurchase: { $sum: '$totalAmount' } } }])",
+    "db.orders.aggregate([{ $lookup: { from: 'customers', localField: 'customerId', foreignField: 'customerId', as: 'customerDetails' } }, { $limit: 5 }])"
+  ],
+  "result": []
+}
