@@ -1,0 +1,7 @@
+
+{
+  "collection": "customers",
+  "description": "Customer analysis query result",
+  "query": "db.customers.find().limit(5)",
+  "result": []
+}
