@@ -1,0 +1,14 @@
+
+{
+  "description": "Records archived during data cleaning",
+  "collections": {
+    "rejected_orders": {
+      "count": 3,
+      "orderIds": ["ORD021", "ORD027", "ORD047"]
+    },
+    "rejected_deliveries": {
+      "count": 4,
+      "deliveryIds": ["DEL012", "DEL021", "DEL027", "DEL047"]
+    }
+  }
+}
