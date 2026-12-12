@@ -1,0 +1,220 @@
+[{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51534"
+  },
+  "productId": "AGG010",
+  "productName": "10mm Stone Aggregate",
+  "grade": "10mm",
+  "pricePerTonne": 1150,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51535"
+  },
+  "productId": "AGG020",
+  "productName": "20mm Stone Aggregate",
+  "grade": "20mm",
+  "pricePerTonne": 1050,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51536"
+  },
+  "productId": "AGG040",
+  "productName": "40mm Stone Aggregate",
+  "grade": "40mm",
+  "pricePerTonne": 980,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51537"
+  },
+  "productId": "AGGDUST",
+  "productName": "Stone Dust",
+  "grade": "dust ",
+  "pricePerTonne": 650,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51538"
+  },
+  "productId": "AGG063",
+  "productName": "63mm Stone Aggregate",
+  "grade": "63mm",
+  "pricePerTonne": "900",
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51539"
+  },
+  "productId": "AGGMIX",
+  "productName": "Crusher Run",
+  "grade": "Mixed",
+  "pricePerTonne": 820,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f5153a"
+  },
+  "productId": "AGG006",
+  "productName": "6mm Stone Aggregate",
+  "grade": "6mm",
+  "pricePerTonne": 1250,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f5153b"
+  },
+  "productId": "AGGGSB",
+  "productName": "Granular Sub-Base",
+  "grade": "GSB",
+  "pricePerTonne": 760,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f5153c"
+  },
+  "productId": "AGGWMM",
+  "productName": "Wet Mix Macadam",
+  "grade": "WMM",
+  "pricePerTonne": 880,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f5153d"
+  },
+  "productId": "AGGRAP",
+  "productName": "Stone Riprap",
+  "grade": "Riprap",
+  "pricePerTonne": 720,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f5153e"
+  },
+  "productId": "AGG012",
+  "productName": "12mm Stone Aggregate",
+  "grade": "12mm",
+  "pricePerTonne": 1120,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f5153f"
+  },
+  "productId": "AGG025",
+  "productName": "25mm Stone Aggregate",
+  "grade": "25mm",
+  "pricePerTonne": 1020,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51540"
+  },
+  "productId": "AGG031",
+  "productName": "31.5mm Stone Aggregate",
+  "grade": "31.5mm",
+  "pricePerTonne": 990,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51541"
+  },
+  "productId": "AGG045",
+  "productName": "45mm Stone Aggregate",
+  "grade": "45mm",
+  "pricePerTonne": 950,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51542"
+  },
+  "productId": "AGG075",
+  "productName": "75mm Stone Aggregate",
+  "grade": "75mm",
+  "pricePerTonne": 850,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51543"
+  },
+  "productId": "AGGSND",
+  "productName": "Manufactured Sand",
+  "grade": "M-Sand",
+  "pricePerTonne": 700,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51544"
+  },
+  "productId": "AGGCHP",
+  "productName": "Stone Chips",
+  "grade": "Chips",
+  "pricePerTonne": 1080,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51545"
+  },
+  "productId": "AGGFIN",
+  "productName": "Fine Aggregate",
+  "grade": "Fine",
+  "pricePerTonne": 680,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51546"
+  },
+  "productId": "AGGCRS",
+  "productName": "Coarse Aggregate",
+  "grade": "Coarse",
+  "pricePerTonne": 940,
+  "unit": "INR/tonne",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1ba68020fcdefa95f51547"
+  },
+  "productId": "AGGREC",
+  "productName": "Recycled Aggregate",
+  "grade": "Recycled",
+  "pricePerTonne": 600,
+  "unit": "INR/tonne",
+  "isActive": true
+}]

@@ -1,0 +1,1343 @@
+[{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51501"
+  },
+  "orderId": "ORD001",
+  "customerId": "CUST005",
+  "orderDate": "2026-04-23",
+  "items": [
+    {
+      "productId": "AGGREC",
+      "productName": "Recycled Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 600,
+      "lineTotal": 18000
+    },
+    {
+      "productId": "AGG045",
+      "productName": "45mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 950,
+      "lineTotal": 9500
+    },
+    {
+      "productId": "AGGSND",
+      "productName": "Manufactured Sand",
+      "quantityTonnes": 10,
+      "unitPrice": 700,
+      "lineTotal": 7000
+    }
+  ],
+  "totalAmount": 34500,
+  "paymentStatus": "Pending",
+  "orderStatus": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51502"
+  },
+  "orderId": "ORD002",
+  "customerId": "CUST018",
+  "orderDate": "2026-03-18",
+  "items": [
+    {
+      "productId": "AGGSND",
+      "productName": "Manufactured Sand",
+      "quantityTonnes": 40,
+      "unitPrice": 700,
+      "lineTotal": 28000
+    },
+    {
+      "productId": "AGGGSB",
+      "productName": "Granular Sub-Base",
+      "quantityTonnes": 20,
+      "unitPrice": 760,
+      "lineTotal": 15200
+    },
+    {
+      "productId": "AGGWMM",
+      "productName": "Wet Mix Macadam",
+      "quantityTonnes": 30,
+      "unitPrice": 880,
+      "lineTotal": 26400
+    }
+  ],
+  "totalAmount": 69600,
+  "paymentStatus": "Pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51503"
+  },
+  "orderId": "ORD003",
+  "customerId": "CUST017",
+  "orderDate": "2026-10-30",
+  "items": [
+    {
+      "productId": "AGGSND",
+      "productName": "Manufactured Sand",
+      "quantityTonnes": 15,
+      "unitPrice": 700,
+      "lineTotal": 10500
+    },
+    {
+      "productId": "AGGREC",
+      "productName": "Recycled Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 600,
+      "lineTotal": 24000
+    }
+  ],
+  "totalAmount": 34500,
+  "paymentStatus": "Pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51504"
+  },
+  "orderId": "ORD004",
+  "customerId": "CUST024",
+  "orderDate": "2026-12-02",
+  "items": [
+    {
+      "productId": "AGGDUST",
+      "productName": "Stone Dust",
+      "quantityTonnes": 30,
+      "unitPrice": 650,
+      "lineTotal": 19500
+    }
+  ],
+  "totalAmount": 19500,
+  "paymentStatus": "Pending",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51505"
+  },
+  "orderId": "ORD005",
+  "customerId": "CUST030",
+  "orderDate": "2026-06-17",
+  "items": [
+    {
+      "productId": "AGG063",
+      "productName": "63mm Stone Aggregate",
+      "quantityTonnes": -20,
+      "unitPrice": 900,
+      "lineTotal": 45000
+    },
+    {
+      "productId": "AGG020",
+      "productName": "20mm Stone Aggregate",
+      "quantityTonnes": 50,
+      "unitPrice": 1050,
+      "lineTotal": 52500
+    },
+    {
+      "productId": "AGG075",
+      "productName": "75mm Stone Aggregate",
+      "quantityTonnes": 25,
+      "unitPrice": 850,
+      "lineTotal": 21250
+    }
+  ],
+  "totalAmount": 118750,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51506"
+  },
+  "orderId": "ORD006",
+  "customerId": "CUST003",
+  "orderDate": "2026-11-14",
+  "items": [
+    {
+      "productId": "AGGSND",
+      "productName": "Manufactured Sand",
+      "quantityTonnes": 75,
+      "unitPrice": 700,
+      "lineTotal": 52500
+    }
+  ],
+  "totalAmount": 52500,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51507"
+  },
+  "orderId": "ORD007",
+  "customerId": "CUST023",
+  "orderDate": "2026-10-25",
+  "items": [
+    {
+      "productId": "AGG025",
+      "productName": "25mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 1020,
+      "lineTotal": 10200
+    },
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 990,
+      "lineTotal": 9900
+    }
+  ],
+  "totalAmount": 20100,
+  "paymentStatus": "Pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51508"
+  },
+  "orderId": "ORD008",
+  "customerId": "CUST020",
+  "orderDate": "2026-06-22",
+  "items": [
+    {
+      "productId": "AGG025",
+      "productName": "25mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 1020,
+      "lineTotal": 30600
+    }
+  ],
+  "totalAmount": 30600,
+  "paymentStatus": "Pending",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51509"
+  },
+  "orderId": "ORD009",
+  "customerId": "CUST001",
+  "orderDate": "2026-04-09",
+  "items": [
+    {
+      "productId": "AGGREC",
+      "productName": "Recycled Aggregate",
+      "quantityTonnes": 75,
+      "unitPrice": 600,
+      "lineTotal": 45000
+    },
+    {
+      "productId": "AGG010",
+      "productName": "10mm Stone Aggregate",
+      "quantityTonnes": 75,
+      "unitPrice": 1150,
+      "lineTotal": 86250
+    },
+    {
+      "productId": "AGGMIX",
+      "productName": "Crusher Run",
+      "quantityTonnes": 60,
+      "unitPrice": 820,
+      "lineTotal": 49200
+    }
+  ],
+  "totalAmount": 180450,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5150a"
+  },
+  "orderId": "ORD010",
+  "customerId": "CUST004",
+  "orderDate": "2026-11-14",
+  "items": [
+    {
+      "productId": "AGG063",
+      "productName": "63mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 900,
+      "lineTotal": 9000
+    },
+    {
+      "productId": "AGGCRS",
+      "productName": "Coarse Aggregate",
+      "quantityTonnes": 60,
+      "unitPrice": 940,
+      "lineTotal": 56400
+    },
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 990,
+      "lineTotal": 29700
+    }
+  ],
+  "totalAmount": 95100,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5150b"
+  },
+  "orderId": "ORD011",
+  "customerId": "CUST015",
+  "orderDate": "2026-06-23",
+  "items": [
+    {
+      "productId": "AGGCRS",
+      "productName": "Coarse Aggregate",
+      "quantityTonnes": 20,
+      "unitPrice": 940,
+      "lineTotal": 18800
+    },
+    {
+      "productId": "AGGGSB",
+      "productName": "Granular Sub-Base",
+      "quantityTonnes": 50,
+      "unitPrice": 760,
+      "lineTotal": 38000
+    },
+    {
+      "productId": "AGGDUST",
+      "productName": "Stone Dust",
+      "quantityTonnes": 20,
+      "unitPrice": 650,
+      "lineTotal": 13000
+    }
+  ],
+  "totalAmount": 69800,
+  "paymentStatus": "Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5150c"
+  },
+  "orderId": "ORD012",
+  "customerId": "CUST022",
+  "orderDate": "2026-03-08",
+  "items": [
+    {
+      "productId": "AGG006",
+      "productName": "6mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 1250,
+      "lineTotal": 37500
+    }
+  ],
+  "totalAmount": 37500,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5150d"
+  },
+  "orderId": "ORD013",
+  "customerId": "CUST004",
+  "orderDate": "2026-05-30",
+  "items": [
+    {
+      "productId": "AGG075",
+      "productName": "75mm Stone Aggregate",
+      "quantityTonnes": 25,
+      "unitPrice": 850,
+      "lineTotal": 21250
+    },
+    {
+      "productId": "AGG045",
+      "productName": "45mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 950,
+      "lineTotal": 38000
+    },
+    {
+      "productId": "AGGRAP",
+      "productName": "Stone Riprap",
+      "quantityTonnes": 60,
+      "unitPrice": 720,
+      "lineTotal": 43200
+    }
+  ],
+  "totalAmount": 102450,
+  "paymentStatus": "pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5150e"
+  },
+  "orderId": "ORD014",
+  "customerId": "CUST019",
+  "orderDate": "2026-05-12",
+  "items": [
+    {
+      "productId": "AGG006",
+      "productName": "6mm Stone Aggregate",
+      "quantityTonnes": 25,
+      "unitPrice": 1250,
+      "lineTotal": 31250
+    },
+    {
+      "productId": "AGGRAP",
+      "productName": "Stone Riprap",
+      "quantityTonnes": 20,
+      "unitPrice": 720,
+      "lineTotal": 14400
+    },
+    {
+      "productId": "AGGDUST",
+      "productName": "Stone Dust",
+      "quantityTonnes": 100,
+      "unitPrice": 650,
+      "lineTotal": 65000
+    }
+  ],
+  "totalAmount": 110650,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5150f"
+  },
+  "orderId": "ORD015",
+  "customerId": "CUST024",
+  "orderDate": "2026-12-01",
+  "items": [
+    {
+      "productId": "AGG010",
+      "productName": "10mm Stone Aggregate",
+      "quantityTonnes": 15,
+      "unitPrice": 1150,
+      "lineTotal": 17250
+    }
+  ],
+  "totalAmount": 17250,
+  "paymentStatus": "Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51510"
+  },
+  "orderId": "ORD016",
+  "customerId": "CUST019",
+  "orderDate": "2026-05-10",
+  "items": [
+    {
+      "productId": "AGGCHP",
+      "productName": "Stone Chips",
+      "quantityTonnes": 50,
+      "unitPrice": 1080,
+      "lineTotal": 54000
+    },
+    {
+      "productId": "AGG025",
+      "productName": "25mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 1020,
+      "lineTotal": 30600
+    },
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 990,
+      "lineTotal": 39600
+    }
+  ],
+  "totalAmount": 124200,
+  "paymentStatus": "Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51511"
+  },
+  "orderId": "ORD017",
+  "customerId": "CUST023",
+  "orderDate": "2026-09-21",
+  "items": [
+    {
+      "productId": "AGGRAP",
+      "productName": "Stone Riprap",
+      "quantityTonnes": 15,
+      "unitPrice": 720,
+      "lineTotal": 10800
+    },
+    {
+      "productId": "AGG045",
+      "productName": "45mm Stone Aggregate",
+      "quantityTonnes": 25,
+      "unitPrice": 950,
+      "lineTotal": 23750
+    }
+  ],
+  "totalAmount": 34550,
+  "paymentStatus": "Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51512"
+  },
+  "orderId": "ORD018",
+  "customerId": "CUST017",
+  "orderDate": "2026-02-07",
+  "items": [
+    {
+      "productId": "AGG010",
+      "productName": "10mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 1150,
+      "lineTotal": 11500
+    },
+    {
+      "productId": "AGGCHP",
+      "productName": "Stone Chips",
+      "quantityTonnes": 25,
+      "unitPrice": 1080,
+      "lineTotal": 27000
+    }
+  ],
+  "totalAmount": 38500,
+  "paymentStatus": "Pending",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51513"
+  },
+  "orderId": "ORD019",
+  "customerId": "CUST025",
+  "orderDate": "2026-03-21",
+  "items": [
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 60,
+      "unitPrice": 990,
+      "lineTotal": 59400
+    },
+    {
+      "productId": "AGGMIX",
+      "productName": "Crusher Run",
+      "quantityTonnes": 10,
+      "unitPrice": 820,
+      "lineTotal": 8200
+    }
+  ],
+  "totalAmount": 67600,
+  "paymentStatus": "Pending",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51514"
+  },
+  "orderId": "ORD020",
+  "customerId": "CUST006",
+  "orderDate": "2026-10-25",
+  "items": [
+    {
+      "productId": "AGGFIN",
+      "productName": "Fine Aggregate",
+      "quantityTonnes": 50,
+      "unitPrice": 680,
+      "lineTotal": 34000
+    }
+  ],
+  "totalAmount": 34000,
+  "paymentStatus": "Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51515"
+  },
+  "orderId": "ORD021",
+  "customerId": "CUST999",
+  "orderDate": "2026-08-02",
+  "items": [
+    {
+      "productId": "AGG063",
+      "productName": "63mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 900,
+      "lineTotal": 36000
+    },
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 990,
+      "lineTotal": 9900
+    },
+    {
+      "productId": "AGGRAP",
+      "productName": "Stone Riprap",
+      "quantityTonnes": 40,
+      "unitPrice": 720,
+      "lineTotal": 28800
+    }
+  ],
+  "totalAmount": 74700,
+  "paymentStatus": "Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51516"
+  },
+  "orderId": "ORD022",
+  "customerId": "CUST030",
+  "orderDate": "2026-10-24",
+  "items": [
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 990,
+      "lineTotal": 9900
+    }
+  ],
+  "totalAmount": 9900,
+  "paymentStatus": "Paid",
+  "orderStatus": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51517"
+  },
+  "orderId": "ORD023",
+  "customerId": "CUST010",
+  "orderDate": "2026-07-19",
+  "items": [
+    {
+      "productId": "AGG010",
+      "productName": "10mm Stone Aggregate",
+      "quantityTonnes": 20,
+      "unitPrice": 1150,
+      "lineTotal": 23000
+    }
+  ],
+  "totalAmount": 23000,
+  "paymentStatus": "Pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51518"
+  },
+  "orderId": "ORD024",
+  "customerId": "CUST006",
+  "orderDate": "2026-04-28",
+  "items": [
+    {
+      "productId": "AGG012",
+      "productName": "12mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 1120,
+      "lineTotal": 33600
+    },
+    {
+      "productId": "AGGRAP",
+      "productName": "Stone Riprap",
+      "quantityTonnes": 75,
+      "unitPrice": 720,
+      "lineTotal": 54000
+    }
+  ],
+  "totalAmount": 87600,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51519"
+  },
+  "orderId": "ORD025",
+  "customerId": "CUST029",
+  "orderDate": "2026-03-14",
+  "items": [
+    {
+      "productId": "AGGCHP",
+      "productName": "Stone Chips",
+      "quantityTonnes": 10,
+      "unitPrice": 1080,
+      "lineTotal": 10800
+    },
+    {
+      "productId": "AGG040",
+      "productName": "40mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 980,
+      "lineTotal": 9800
+    }
+  ],
+  "totalAmount": 20600,
+  "paymentStatus": "Pending",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5151a"
+  },
+  "orderId": "ORD026",
+  "customerId": "CUST027",
+  "orderDate": "2026-10-19",
+  "items": [
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 15,
+      "unitPrice": 990,
+      "lineTotal": 14850
+    }
+  ],
+  "totalAmount": 14850,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5151b"
+  },
+  "orderId": "ORD027",
+  "customerId": "CUST011",
+  "orderDate": "2026-03-30",
+  "items": [
+    {
+      "productId": "AGG075",
+      "productName": "75mm Stone Aggregate",
+      "quantityTonnes": 15,
+      "unitPrice": 850,
+      "lineTotal": 12750
+    }
+  ],
+  "totalAmount": 12750,
+  "paymentStatus": "Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5151c"
+  },
+  "orderId": "ORD028",
+  "customerId": "CUST003",
+  "orderDate": "2026-04-01",
+  "items": [
+    {
+      "productId": "AGGWMM",
+      "productName": "Wet Mix Macadam",
+      "quantityTonnes": 30,
+      "unitPrice": 880,
+      "lineTotal": 26400
+    },
+    {
+      "productId": "AGG006",
+      "productName": "6mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 1250,
+      "lineTotal": 50000
+    }
+  ],
+  "totalAmount": 76400,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5151d"
+  },
+  "orderId": "ORD029",
+  "customerId": "CUST025",
+  "orderDate": "2026-11-23",
+  "items": [
+    {
+      "productId": "AGGMIX",
+      "productName": "Crusher Run",
+      "quantityTonnes": 40,
+      "unitPrice": 820,
+      "lineTotal": 32800
+    }
+  ],
+  "totalAmount": 32800,
+  "paymentStatus": "Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5151e"
+  },
+  "orderId": "ORD030",
+  "customerId": "CUST022",
+  "orderDate": "2026-09-20",
+  "items": [
+    {
+      "productId": "AGG020",
+      "productName": "20mm Stone Aggregate",
+      "quantityTonnes": 20,
+      "unitPrice": 1050,
+      "lineTotal": 21000
+    }
+  ],
+  "totalAmount": 21000,
+  "paymentStatus": "Pending",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5151f"
+  },
+  "orderId": "ORD031",
+  "customerId": "CUST026",
+  "orderDate": "2026-08-03",
+  "items": [
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 990,
+      "lineTotal": 29700
+    }
+  ],
+  "totalAmount": 29700,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51520"
+  },
+  "orderId": "ORD032",
+  "customerId": "CUST006",
+  "orderDate": "2026-05-08",
+  "items": [
+    {
+      "productId": "AGGFIN",
+      "productName": "Fine Aggregate",
+      "quantityTonnes": 50,
+      "unitPrice": 680,
+      "lineTotal": 34000
+    },
+    {
+      "productId": "AGG020",
+      "productName": "20mm Stone Aggregate",
+      "quantityTonnes": 50,
+      "unitPrice": 1050,
+      "lineTotal": 52500
+    },
+    {
+      "productId": "AGG025",
+      "productName": "25mm Stone Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 1020,
+      "lineTotal": 10200
+    }
+  ],
+  "totalAmount": 96700,
+  "paymentStatus": "Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51521"
+  },
+  "orderId": "ORD033",
+  "customerId": "CUST023",
+  "orderDate": "2026-01-27",
+  "items": [
+    {
+      "productId": "AGGDUST",
+      "productName": "Stone Dust",
+      "quantityTonnes": 30,
+      "unitPrice": 650,
+      "lineTotal": 19500
+    },
+    {
+      "productId": "AGG012",
+      "productName": "12mm Stone Aggregate",
+      "quantityTonnes": 75,
+      "unitPrice": 1120,
+      "lineTotal": 84000
+    },
+    {
+      "productId": "AGG063",
+      "productName": "63mm Stone Aggregate",
+      "quantityTonnes": 15,
+      "unitPrice": 900,
+      "lineTotal": 13500
+    }
+  ],
+  "totalAmount": 117000,
+  "paymentStatus": "Pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51522"
+  },
+  "orderId": "ORD034",
+  "customerId": "CUST019",
+  "orderDate": "2026-01-01",
+  "items": [
+    {
+      "productId": "AGGREC",
+      "productName": "Recycled Aggregate",
+      "quantityTonnes": 75,
+      "unitPrice": 600,
+      "lineTotal": 45000
+    }
+  ],
+  "totalAmount": 45000,
+  "paymentStatus": "Pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51523"
+  },
+  "orderId": "ORD035",
+  "customerId": "CUST025",
+  "orderDate": "2026-11-27",
+  "items": [
+    {
+      "productId": "AGG012",
+      "productName": "12mm Stone Aggregate",
+      "quantityTonnes": 75,
+      "unitPrice": 1120,
+      "lineTotal": 84000
+    },
+    {
+      "productId": "AGG045",
+      "productName": "45mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 950,
+      "lineTotal": 38000
+    },
+    {
+      "productId": "AGGCHP",
+      "productName": "Stone Chips",
+      "quantityTonnes": 100,
+      "unitPrice": 1080,
+      "lineTotal": 108000
+    }
+  ],
+  "totalAmount": 230000,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51524"
+  },
+  "orderId": "ORD036",
+  "customerId": "CUST014",
+  "orderDate": "2026-01-06",
+  "items": [
+    {
+      "productId": "AGGWMM",
+      "productName": "Wet Mix Macadam",
+      "quantityTonnes": 60,
+      "unitPrice": 880,
+      "lineTotal": 52800
+    },
+    {
+      "productId": "AGG012",
+      "productName": "12mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 1120,
+      "lineTotal": 44800
+    },
+    {
+      "productId": "AGG031",
+      "productName": "31.5mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 990,
+      "lineTotal": 39600
+    }
+  ],
+  "totalAmount": 137200,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51525"
+  },
+  "orderId": "ORD037",
+  "customerId": "CUST026",
+  "orderDate": "2026-07-22",
+  "items": [
+    {
+      "productId": "AGGSND",
+      "productName": "Manufactured Sand",
+      "quantityTonnes": 40,
+      "unitPrice": 700,
+      "lineTotal": 28000
+    },
+    {
+      "productId": "AGGDUST",
+      "productName": "Stone Dust",
+      "quantityTonnes": 50,
+      "unitPrice": 650,
+      "lineTotal": 32500
+    }
+  ],
+  "totalAmount": 60500,
+  "paymentStatus": "Pending",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51526"
+  },
+  "orderId": "ORD038",
+  "customerId": "CUST012",
+  "orderDate": "2026-10-25",
+  "items": [
+    {
+      "productId": "AGGMIX",
+      "productName": "Crusher Run",
+      "quantityTonnes": 25,
+      "unitPrice": 820,
+      "lineTotal": 20500
+    },
+    {
+      "productId": "AGGREC",
+      "productName": "Recycled Aggregate",
+      "quantityTonnes": 25,
+      "unitPrice": 600,
+      "lineTotal": 15000
+    },
+    {
+      "productId": "AGG075",
+      "productName": "75mm Stone Aggregate",
+      "quantityTonnes": 75,
+      "unitPrice": 850,
+      "lineTotal": 63750
+    }
+  ],
+  "totalAmount": 99250,
+  "paymentStatus": "Pending",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51527"
+  },
+  "orderId": "ORD039",
+  "customerId": "CUST009",
+  "orderDate": "2026-11-25",
+  "items": [
+    {
+      "productId": "AGG010",
+      "productName": "10mm Stone Aggregate",
+      "quantityTonnes": 50,
+      "unitPrice": 1150,
+      "lineTotal": 57500
+    }
+  ],
+  "totalAmount": 57500,
+  "paymentStatus": "Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51528"
+  },
+  "orderId": "ORD040",
+  "customerId": "CUST005",
+  "orderDate": "2026-06-17",
+  "items": [
+    {
+      "productId": "AGG006",
+      "productName": "6mm Stone Aggregate",
+      "quantityTonnes": 15,
+      "unitPrice": 1250,
+      "lineTotal": 18750
+    },
+    {
+      "productId": "AGGCRS",
+      "productName": "Coarse Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 940,
+      "lineTotal": 37600
+    }
+  ],
+  "totalAmount": 56350,
+  "paymentStatus": "Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51529"
+  },
+  "orderId": "ORD041",
+  "customerId": "CUST024",
+  "orderDate": "2026-12-07",
+  "items": [
+    {
+      "productId": "AGG010",
+      "productName": "10mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 1150,
+      "lineTotal": 34500
+    },
+    {
+      "productId": "AGGWMM",
+      "productName": "Wet Mix Macadam",
+      "quantityTonnes": 25,
+      "unitPrice": 880,
+      "lineTotal": 22000
+    },
+    {
+      "productId": "AGGCRS",
+      "productName": "Coarse Aggregate",
+      "quantityTonnes": 50,
+      "unitPrice": 940,
+      "lineTotal": 47000
+    }
+  ],
+  "totalAmount": 103500,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5152a"
+  },
+  "orderId": "ORD042",
+  "customerId": "CUST027",
+  "orderDate": "2026-01-18",
+  "items": [
+    {
+      "productId": "AGGMIX",
+      "productName": "Crusher Run",
+      "quantityTonnes": 15,
+      "unitPrice": 820,
+      "lineTotal": 12300
+    }
+  ],
+  "totalAmount": 12300,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5152b"
+  },
+  "orderId": "ORD043",
+  "customerId": "CUST025",
+  "orderDate": "2026-10-09",
+  "items": [
+    {
+      "productId": "AGGREC",
+      "productName": "Recycled Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 600,
+      "lineTotal": 6000
+    },
+    {
+      "productId": "AGGSND",
+      "productName": "Manufactured Sand",
+      "quantityTonnes": 50,
+      "unitPrice": 700,
+      "lineTotal": 35000
+    }
+  ],
+  "totalAmount": 41000,
+  "paymentStatus": "Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5152c"
+  },
+  "orderId": "ORD044",
+  "customerId": "CUST007",
+  "orderDate": "2026-06-19",
+  "items": [
+    {
+      "productId": "AGGFIN",
+      "productName": "Fine Aggregate",
+      "quantityTonnes": 60,
+      "unitPrice": 680,
+      "lineTotal": 40800
+    }
+  ],
+  "totalAmount": 40800,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5152d"
+  },
+  "orderId": "ORD045",
+  "customerId": "CUST015",
+  "orderDate": "2026-03-08",
+  "items": [
+    {
+      "productId": "AGG010",
+      "productName": "10mm Stone Aggregate",
+      "quantityTonnes": 100,
+      "unitPrice": 1150,
+      "lineTotal": 115000
+    }
+  ],
+  "totalAmount": 115000,
+  "paymentStatus": "Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5152e"
+  },
+  "orderId": "ORD046",
+  "customerId": "CUST003",
+  "orderDate": "2026-07-16",
+  "items": [
+    {
+      "productId": "AGGCHP",
+      "productName": "Stone Chips",
+      "quantityTonnes": 25,
+      "unitPrice": 1080,
+      "lineTotal": 27000
+    },
+    {
+      "productId": "AGG063",
+      "productName": "63mm Stone Aggregate",
+      "quantityTonnes": 20,
+      "unitPrice": 900,
+      "lineTotal": 18000
+    },
+    {
+      "productId": "AGG075",
+      "productName": "75mm Stone Aggregate",
+      "quantityTonnes": 40,
+      "unitPrice": 850,
+      "lineTotal": 34000
+    }
+  ],
+  "totalAmount": 79000,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f5152f"
+  },
+  "orderId": "ORD047",
+  "customerId": "CUST011",
+  "orderDate": "2026-03-27",
+  "items": [
+    {
+      "productId": "AGGFIN",
+      "productName": "Fine Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 680,
+      "lineTotal": 20400
+    },
+    {
+      "productId": "AGGREC",
+      "productName": "Recycled Aggregate",
+      "quantityTonnes": 60,
+      "unitPrice": 600,
+      "lineTotal": 36000
+    },
+    {
+      "productId": "AGG012",
+      "productName": "12mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 1120,
+      "lineTotal": 33600
+    }
+  ],
+  "totalAmount": 90000,
+  "paymentStatus": "Pending",
+  "orderStatus": "Processing"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51530"
+  },
+  "orderId": "ORD048",
+  "customerId": "CUST017",
+  "orderDate": "2026-04-20",
+  "items": [
+    {
+      "productId": "AGGFIN",
+      "productName": "Fine Aggregate",
+      "quantityTonnes": 10,
+      "unitPrice": 680,
+      "lineTotal": 6800
+    },
+    {
+      "productId": "AGGDUST",
+      "productName": "Stone Dust",
+      "quantityTonnes": 50,
+      "unitPrice": 650,
+      "lineTotal": 32500
+    }
+  ],
+  "totalAmount": 39300,
+  "paymentStatus": "Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51531"
+  },
+  "orderId": "ORD049",
+  "customerId": "CUST014",
+  "orderDate": "2026-02-11",
+  "items": [
+    {
+      "productId": "AGGSND",
+      "productName": "Manufactured Sand",
+      "quantityTonnes": 75,
+      "unitPrice": 700,
+      "lineTotal": 52500
+    },
+    {
+      "productId": "AGGDUST",
+      "productName": "Stone Dust",
+      "quantityTonnes": 60,
+      "unitPrice": 650,
+      "lineTotal": 39000
+    }
+  ],
+  "totalAmount": 91500,
+  "paymentStatus": "Partially Paid",
+  "orderStatus": "Confirmed"
+},
+{
+  "_id": {
+    "$oid": "6b1ba67520fcdefa95f51532"
+  },
+  "orderId": "ORD050",
+  "customerId": "CUST022",
+  "orderDate": "2026-01-17",
+  "items": [
+    {
+      "productId": "AGG025",
+      "productName": "25mm Stone Aggregate",
+      "quantityTonnes": 30,
+      "unitPrice": 1020,
+      "lineTotal": 30600
+    }
+  ],
+  "totalAmount": 30600,
+  "paymentStatus": "Paid",
+  "orderStatus": "Completed"
+}]
