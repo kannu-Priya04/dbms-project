@@ -1,0 +1,8 @@
+
+{
+  "collection": "products",
+  "description": "Product analysis query result",
+  "query": "db.products.find({ productId: { $in: ['AGGGSB', 'AGGDUST', 'AGG063'] } })",
+  "result": []
+}
+
