@@ -1,0 +1,330 @@
+[{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514ad"
+  },
+  "customerId": "CUST001",
+  "customerName": "Aarav Bansal",
+  "customerType": "Contractor",
+  "city": "Rohtak",
+  "phone": "+91-9848842766",
+  "createdDate": "2025-05-30"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514ae"
+  },
+  "customerId": "CUST002",
+  "customerName": "Vivaan Malik",
+  "customerType": "Road Developer",
+  "city": "Fatehabad",
+  "phone": "+91-9826928719",
+  "createdDate": "2025-11-25"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514af"
+  },
+  "customerId": "CUST003",
+  "customerName": "Aditya Kumar",
+  "customerType": "Construction Company",
+  "city": " hisar ",
+  "phone": "+91-9874859990",
+  "createdDate": "2025-04-21"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b0"
+  },
+  "customerId": "CUST004",
+  "customerName": "Vihaan Yadav",
+  "customerType": "Road Developer",
+  "city": "Gurugram",
+  "phone": "+91-9876376033",
+  "createdDate": "2025-07-02"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b1"
+  },
+  "customerId": "CUST005",
+  "customerName": "Arjun Singh",
+  "customerType": "Road Developer",
+  "city": "Rohtak",
+  "phone": "+91-9850651879",
+  "createdDate": "2025-05-16"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b2"
+  },
+  "customerId": "CUST006",
+  "customerName": "Reyansh Yadav",
+  "customerType": "Construction Company",
+  "city": "Hisar",
+  "phone": null,
+  "createdDate": "2025-05-14"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b3"
+  },
+  "customerId": "CUST007",
+  "customerName": "Aanya Gupta",
+  "customerType": "Road Developer",
+  "city": "Gurugram",
+  "phone": "+91-9829032550",
+  "createdDate": "2025-04-16"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b4"
+  },
+  "customerId": "CUST008",
+  "customerName": "Diya Mehta",
+  "customerType": "Contractor",
+  "city": "Bhiwani",
+  "phone": "+91-9875502436",
+  "createdDate": "2025-09-01"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b5"
+  },
+  "customerId": "CUST009",
+  "customerName": "Ishita Yadav",
+  "customerType": "contractor",
+  "city": "Fatehabad",
+  "phone": "+91-9874420986",
+  "createdDate": "2025-04-18"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b6"
+  },
+  "customerId": "CUST010",
+  "customerName": "Kavya Malik",
+  "customerType": "Construction Company",
+  "city": "Rohtak",
+  "phone": "+91-9881136539",
+  "createdDate": "2025-06-03"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b7"
+  },
+  "customerId": "CUST031",
+  "customerName": "Meera Bansal",
+  "customerType": "Contractor",
+  "city": "Delhi",
+  "phone": "+91-9874649430",
+  "createdDate": "2025-06-21"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b8"
+  },
+  "customerId": "CUST012",
+  "customerName": "Riya Gupta",
+  "customerType": "Contractor",
+  "city": "Bhiwani",
+  "phone": "+91-9857494484",
+  "createdDate": "2025-04-15"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514b9"
+  },
+  "customerId": "CUST013",
+  "customerName": "Anaya Sharma",
+  "customerType": "Contractor",
+  "city": "Panipat",
+  "phone": "+91-9851407574",
+  "createdDate": "2025-03-15"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514ba"
+  },
+  "customerId": "CUST014",
+  "customerName": "Kabir Yadav",
+  "customerType": "Construction Company",
+  "city": "Delhi",
+  "phone": "+91-9870708436",
+  "createdDate": "2025-03-20"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514bb"
+  },
+  "customerId": "CUST015",
+  "customerName": "Ishaan Malik",
+  "customerType": "Road Developer",
+  "city": "Rohtak",
+  "phone": "+91-9892864282",
+  "createdDate": "2025-03-26"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514bc"
+  },
+  "customerId": "CUST016",
+  "customerName": "Dev Verma",
+  "customerType": "Construction Company",
+  "city": "",
+  "phone": "+91-9847583712",
+  "createdDate": "2025-08-27"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514bd"
+  },
+  "customerId": "CUST017",
+  "customerName": "Saanvi Kumar",
+  "customerType": "Road Developer",
+  "city": "Bhiwani",
+  "phone": "+91-9842761582",
+  "createdDate": "2025-01-31"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514be"
+  },
+  "customerId": "CUST018",
+  "customerName": "Myra Arora",
+  "customerType": "Contractor",
+  "city": "Delhi",
+  "phone": "+91-9879623928",
+  "createdDate": "2025-07-29"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514bf"
+  },
+  "customerId": "CUST019",
+  "customerName": "Neha Malik",
+  "customerType": "Road Developer",
+  "city": "Delhi",
+  "phone": "+91-9839285414",
+  "createdDate": "2025-06-16"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c0"
+  },
+  "customerId": "CUST020",
+  "customerName": "Rahul Sharma",
+  "customerType": "Contractor",
+  "city": "Bhiwani",
+  "phone": "+91-9839851169",
+  "createdDate": "2025-11-03"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c1"
+  },
+  "customerId": "CUST021",
+  "customerName": "Simran Verma",
+  "customerType": "Construction Company",
+  "city": "Panipat",
+  "phone": "+91-9843859609",
+  "createdDate": "2025-07-02"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c2"
+  },
+  "customerId": "CUST022",
+  "customerName": "Karan Malik",
+  "customerType": "Road Developer",
+  "city": "Sirsa",
+  "phone": "+91-9850732534",
+  "createdDate": "2025-05-25"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c3"
+  },
+  "customerId": "CUST023",
+  "customerName": "Nisha Verma",
+  "customerType": "Road Developer",
+  "city": "Hisar",
+  "phone": "+91-9887346502",
+  "createdDate": "2025-07-24"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c4"
+  },
+  "customerId": "CUST024",
+  "customerName": "Aman Gupta",
+  "customerType": "Construction Company",
+  "city": "Rohtak",
+  "phone": "+91-9828158475",
+  "createdDate": "2025-07-22"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c5"
+  },
+  "customerId": "CUST025",
+  "customerName": "Pooja Mehta",
+  "customerType": "Road Developer",
+  "city": "Sirsa",
+  "phone": "+91-9875502205",
+  "createdDate": "2025-02-23"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c6"
+  },
+  "customerId": "CUST026",
+  "customerName": "Rohan Kumar",
+  "customerType": "Contractor",
+  "city": "Hisar",
+  "phone": "+91-9836209337",
+  "createdDate": "2025-02-27"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c7"
+  },
+  "customerId": "CUST027",
+  "customerName": "Tanya Sharma",
+  "customerType": "Contractor",
+  "city": "Sirsa",
+  "phone": "+91-9845509439",
+  "createdDate": "2025-01-11"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c8"
+  },
+  "customerId": "CUST028",
+  "customerName": "Manav Sharma",
+  "customerType": "Contractor",
+  "city": "Delhi",
+  "phone": "+91-9874732117",
+  "createdDate": "2025-10-29"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514c9"
+  },
+  "customerId": "CUST029",
+  "customerName": "Sakshi Bansal",
+  "customerType": "Contractor",
+  "city": "Delhi",
+  "phone": "+91-9811571680",
+  "createdDate": "2025-06-30"
+},
+{
+  "_id": {
+    "$oid": "6b1ba64720fcdefa95f514ca"
+  },
+  "customerId": "CUST030",
+  "customerName": "Yash Singh",
+  "customerType": "Road Developer",
+  "city": "Sirsa",
+  "phone": "+91-9888438378",
+  "createdDate": "2025-02-22"
+}]
