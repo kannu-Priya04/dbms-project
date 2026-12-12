@@ -1,0 +1,10 @@
+
+{
+  "collection": "deliveries",
+  "description": "Delivery status analysis",
+  "queries": [
+    "db.deliveries.countDocuments()",
+    "db.deliveries.aggregate([{ $group: { _id: '$deliveryStatus', totalDeliveries: { $sum: 1 } } }])"
+  ],
+  "result": []
+}
