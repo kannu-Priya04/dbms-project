@@ -2,42 +2,53 @@
 # Database Structure – Stone Aggregates Business
 
 ## 1. Database Name
-
 stone_aggregates_db
 
-## 2. Database Management System
+## 2. Collections
 
-MongoDB (NoSQL Database)
+### 1. Customers
+Stores customer information such as customer ID, name, customer type, city, phone number and registration date.
 
-## 3. Collections
+### 2. Products
+Stores stone aggregate product details, grades, prices per tonne, units and active status.
 
-The database contains four collections:
+### 3. Orders
+Stores customer orders, product details, quantities, prices, total amounts, payment status and order status.
 
-### Customers
-Stores customer information.
+### 4. Deliveries
+Stores delivery information such as delivery ID, order ID, vehicle number, driver name, dispatched quantity, delivery date and delivery status.
 
-### Products
-Stores stone aggregate product details.
+### 5. Rejected Orders
+Stores orders that contain invalid customer references. These records are preserved for review.
 
-### Orders
-Stores customer orders and order information.
+### 6. Rejected Deliveries
+Stores deliveries linked to invalid or rejected orders. These records are preserved for review.
 
-### Deliveries
-Stores delivery details and order delivery status.
+## 3. Database Relationships
 
-## 4. Database Relationships
+- Customers to Orders: Connected through customerId.
+- Orders to Deliveries: Connected through orderId.
+- Orders to Products: Product information is stored inside the items array.
 
-- One customer can place multiple orders.
-- One order can contain product details.
-- Each delivery is linked to an order.
-- Products are used to fulfil customer orders.
+## 4. Relationship Diagram
 
-## 5. Database Purpose
+Customers (1) ---- (Many) Orders
 
-The database helps manage customers, products, orders and deliveries efficiently.
+Orders (1) ---- (Many) Deliveries
 
-## 6. Tools Used
+Orders ---- Products (Product details stored in items array)
 
-- MongoDB Atlas
-- MongoDB Compass
-- MongoDB Shell
+## 5. Data Integrity
+
+- Customer IDs should be unique.
+- Product IDs should be unique.
+- Order IDs should be unique.
+- Delivery IDs should be unique.
+- Every active order should refer to a valid customer.
+- Every active delivery should refer to a valid order.
+
+## 6. Conclusion
+
+The database structure helps manage customers, products, orders and deliveries. Separate rejected collections preserve invalid records and help maintain data integrity.
+
+
