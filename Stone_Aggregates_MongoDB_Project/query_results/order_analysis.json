@@ -1,0 +1,10 @@
+
+{
+  "collection": "orders",
+  "description": "Order and payment status analysis",
+  "queries": [
+    "db.orders.countDocuments()",
+    "db.orders.aggregate([{ $group: { _id: '$paymentStatus', totalOrders: { $sum: 1 }, totalAmount: { $sum: '$totalAmount' } } }])"
+  ],
+  "result": []
+}
