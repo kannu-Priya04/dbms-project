@@ -1,48 +1,86 @@
 
 # Data Dictionary – Stone Aggregates Business
 
-## 1. Database Information
+## 1. Customers Collection
 
-Database Name: stone_aggregates_db
+| Field Name | Data Type | Description |
+|---|---|---|
+| _id | ObjectId | Unique MongoDB document identifier |
+| customerId | String | Unique customer identification number |
+| customerName | String | Name of the customer |
+| customerType | String | Type of customer |
+| city | String | Customer's city |
+| phone | String | Customer contact number |
+| createdDate | String | Customer registration date |
 
-This database manages the operations of a Stone Aggregates Business using MongoDB.
+## 2. Products Collection
 
-## 2. Collections
+| Field Name | Data Type | Description |
+|---|---|---|
+| _id | ObjectId | Unique MongoDB document identifier |
+| productId | String | Unique product identification number |
+| productName | String | Name of the aggregate product |
+| grade | String | Product grade or category |
+| pricePerTonne | Number | Price per tonne |
+| unit | String | Unit used for pricing |
+| isActive | Boolean | Indicates whether the product is active |
 
-The database contains four collections:
+## 3. Orders Collection
 
-1. Customers
-2. Products
-3. Orders
-4. Deliveries
+| Field Name | Data Type | Description |
+|---|---|---|
+| _id | ObjectId | Unique MongoDB document identifier |
+| orderId | String | Unique order identification number |
+| customerId | String | ID of the customer placing the order |
+| orderDate | String | Date of the order |
+| items | Array | List of products included in the order |
+| items.productId | String | Product identification number |
+| items.productName | String | Product name |
+| items.quantityTonnes | Number | Quantity ordered in tonnes |
+| items.unitPrice | Number | Price per tonne |
+| items.lineTotal | Number | Total price for the product line |
+| totalAmount | Number | Total order amount |
+| paymentStatus | String | Payment status |
+| orderStatus | String | Current order status |
 
-## 3. Customers Collection
+## 4. Deliveries Collection
 
-Stores information about business customers.
+| Field Name | Data Type | Description |
+|---|---|---|
+| _id | ObjectId | Unique MongoDB document identifier |
+| deliveryId | String | Unique delivery identification number |
+| orderId | String | Related order identification number |
+| vehicleNumber | String | Vehicle registration number |
+| driverName | String | Name of the delivery driver |
+| quantityDispatchedTonnes | Number | Quantity dispatched in tonnes |
+| deliveryDate | String | Date of delivery |
+| deliveryStatus | String | Current delivery status |
 
-| Field Name | Description |
-|---|---|
-| customerId | Unique customer ID |
-| customerName | Name of customer |
-| customerType | Type of customer |
-| city | Customer's city |
-| phone | Contact number |
-| createdDate | Date customer was created |
+## 5. Rejected Orders Collection
 
-## 4. Products Collection
+| Field Name | Data Type | Description |
+|---|---|---|
+| _id | ObjectId | Original MongoDB document identifier |
+| orderId | String | Rejected order identification number |
+| customerId | String | Invalid customer reference |
+| rejectionReason | String | Reason for rejection |
+| recordStatus | String | Rejection status |
 
-Stores information about stone aggregate products.
+The collection also retains the original order fields, including items, totalAmount, paymentStatus and orderStatus.
 
-## 5. Orders Collection
+## 6. Rejected Deliveries Collection
 
-Stores customer order information.
+| Field Name | Data Type | Description |
+|---|---|---|
+| _id | ObjectId | Original MongoDB document identifier |
+| deliveryId | String | Rejected delivery identification number |
+| orderId | String | Related invalid or rejected order |
+| rejectionReason | String | Reason for rejection |
+| recordStatus | String | Rejection status |
 
-## 6. Deliveries Collection
+The collection also retains the original delivery fields, including vehicleNumber, driverName, quantityDispatchedTonnes, deliveryDate and deliveryStatus.
 
-Stores information related to product deliveries.
+## 7. Conclusion
 
-## 7. Database Technology
+This data dictionary explains the main fields, data types and purposes of the database collections. It helps users understand the database structure and maintain consistent data.
 
-- Database: MongoDB
-- Interface: MongoDB Compass
-- Query Language: MongoDB Query Language
