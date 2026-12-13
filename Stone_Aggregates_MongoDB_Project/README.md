@@ -1,5 +1,6 @@
 
-# Stone Aggregates Business - MongoDB DBMS Project
+# ASSIGNMENT -1
+Stone Aggregates Business - MongoDB DBMS Project 
 
 ## 1. Project Overview
 This project is based on a Stone Aggregates business that supplies construction materials such as stone aggregates, crusher run and granular sub-base.
