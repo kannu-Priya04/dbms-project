@@ -51,4 +51,26 @@ All 731 documents contain the required fields.
 
 - Check numeric field ranges and data types.
 - Complete final data quality assessment.
+## 7. Numeric Range Validation
 
+A MongoDB query was executed to identify values outside the expected logical ranges.
+
+Fields checked:
+- Season: 1–4
+- Year: 0–1
+- Month: 1–12
+- Holiday: 0–1
+- Weekday: 0–6
+- Working day: 0–1
+- Weather situation: 1–4
+- Temperature, feeling temperature, humidity and windspeed: 0–1
+- Casual, registered and total rentals: non-negative values
+
+**Result: 0 invalid records out of 731.**
+
+All checked numeric values fall within the specified ranges.
+
+## 8. Pending Validation
+
+- Verify MongoDB field data types.
+- Complete final data quality assessment.
