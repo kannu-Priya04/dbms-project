@@ -39,12 +39,16 @@ Verification:
 
 The customer segment totals match the overall rental count.
 
-## 5. Pending Validation
+## 5. Missing Field Validation
 
-- Check missing fields.
+A MongoDB query using `$exists: false` was executed to check all 16 required fields.
+
+**Result: 0 documents with missing required fields.**
+
+All 731 documents contain the required fields.
+
+## 6. Pending Validation
+
 - Check numeric field ranges and data types.
 - Complete final data quality assessment.
 
-## 6. Conclusion
-
-The dataset was successfully imported into MongoDB and the initial record-count, duplicate-date and rental reconciliation checks passed. Further quality checks will be documented before business analysis begins.
